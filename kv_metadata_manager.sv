@@ -8,7 +8,6 @@ module  kv_metadata_manager import kvp_pkg::*; (
         );
 
         integer num_tokens;
-        logic [PAGE_W - 1:0] logical_page;
 
         always_comb begin 
             logical_page = PAGE_W'(num_tokens / PAGE_SIZE);
