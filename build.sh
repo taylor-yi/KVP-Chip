@@ -13,7 +13,7 @@ if [ ! -f "$TB" ]; then
 fi
 
 verilator --binary --trace -j 0 -Wno-fatal \
-	kvp_pkg.sv "$TB" \
+	../rtl/kvp_pkg.sv "$TB" \
 	-y . \
 	--top-module "$1"
 
