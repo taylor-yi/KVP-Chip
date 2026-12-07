@@ -1,0 +1,7 @@
+{
+  "DESIGN_NAME": "kv_mem_interface",
+  "VERILOG_FILES": "dir::build/design.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 40,
+  "SYNTH_STRATEGY": "DELAY 2"
+}
